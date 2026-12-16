@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#cbb096" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Atra — The Dreamkeeper | Nuraga Mimpi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative background shapes matching wireframe aesthetic -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="bg-arc bg-arc-1"></span>
+    <span class="bg-arc bg-arc-2"></span>
+    <span class="bg-arc bg-arc-3"></span>
+  </div>
+
+  <div class="app-shell">
+    <!-- Mobile Top App Bar (visible on Android / iPhone <= 820px) -->
+    <header class="mobile-topbar">
+      <button class="mobile-brand" data-route="home" type="button">
+        <span class="mobile-brand-avatar">
+          <img src="assets/atra/atra-idle.png" alt="Atra" />
+        </span>
+        <span class="mobile-brand-copy">
+          <strong>ATRA</strong>
+          <small>Nuraga Mimpi</small>
+        </span>
+      </button>
+      <div class="mobile-top-actions">
+        <button class="mobile-quick-pill" data-route="komik" type="button">Komik</button>
+        <button class="mobile-quick-pill is-accent" data-route="atra" type="button">
+          <span class="live-dot" aria-hidden="true"></span>
+          Atra AI
+        </button>
+      </div>
+    </header>
+
+    <!-- Left Navigation Sidebar (Wireframe: Home, Atra, Shop) -->
+    <aside class="sidebar" aria-label="Navigasi Utama">
+      <div class="brand-badge">
+        <div class="brand-avatar">
+          <img src="assets/atra/atra-idle.png" alt="Logo Atra" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ATRA</span>
+          <span class="brand-sub">Nuraga Mimpi</span>
+        </div>
+      </div>
+
+      <nav class="side-nav">
+        <button class="nav-pill is-active" data-route="home" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/></svg>
+          </span>
+          <span>Home</span>
+        </button>
+
+        <button class="nav-pill" data-route="atra" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 1 7 7c0 2.5-1.3 4.7-3.3 5.9L15 19H9l-.7-3.1A7 7 0 0 1 12 3z"/><path d="M9.5 22h5"/><circle cx="9.5" cy="10" r="0.8" fill="currentColor"/><circle cx="14.5" cy="10" r="0.8" fill="currentColor"/></svg>
+          </span>
+          <span>Atra</span>
+          <span class="nav-badge">AI</span>
+        </button>
+
+        <button class="nav-pill" data-route="shop" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+          </span>
+          <span>Shop</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p class="sidebar-quote">“Setiap tindakan kecil dapat membawa perubahan besar.”</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Viewport -->
+    <main class="main-stage">
+      <!-- ==================== HOME PAGE (Wireframe-9) ==================== -->
+      <section id="page-home" class="page is-active" aria-labelledby="home-title">
+        <article class="hero-card">
+          <div class="hero-content">
+            <span class="eyebrow">Pengenalan Karakter • The Dreamkeeper</span>
+            <h1 id="home-title" class="hero-title">Atra</h1>
+            <p class="hero-desc">
+              Atra adalah gadis remaja ceria berambut coklat bergelombang dengan baju kodok hijau dan kacamata khasnya yang tinggal di Desa Nuraga bersama Bibinya, Diana. Penuh rasa ingin tahu dan berhati lembut, Atra melangkah antara dunia nyata dan <strong>Nuraga Mimpi</strong> untuk menjaga kedamaian batin serta keseimbangan alam.
+            </p>
+            <div class="hero-tags">
+              <span class="chip">Rambut Coklat Twintails</span>
+              <span class="chip">Baju Kodok Hijau</span>
+              <span class="chip">Penjaga Alam &amp; Mimpi</span>
+            </div>
+            <div class="hero-actions">
+              <button class="btn-primary" data-route="atra" type="button">
+                Bicara dengan Atra AI
+              </button>
+              <button class="btn-secondary" data-route="komik" type="button">
+                Baca Chapter 1
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-portrait-wrap">
+            <div class="hero-circles" aria-hidden="true">
+              <span class="circle c1"></span>
+              <span class="circle c2"></span>
+              <span class="circle c3"></span>
+            </div>
+            <img
+              src="assets/atra/atra-idle.png"
+              alt="Ilustrasi karakter Atra"
+              class="hero-portrait anim-float"
+            />
+          </div>
+        </article>
+
+        <!-- 4 Clickable Feature Cards matching Wireframe-9 -->
+        <div class="home-cards-grid">
+          <button class="feature-card card-art" data-route="art" type="button">
+            <div class="card-media">
+              <img src="assets/art/atra-stained-glass.jpg" alt="Karya Seni Atra" />
+              <div class="card-scrim"></div>
+            </div>
+            <div class="card-overlay">
+              <span class="card-tag">Galeri</span>
+              <span class="card-label">ART</span>
+              <span class="card-hint">Lihat Art &amp; Konsep</span>
+            </div>
+          </button>
+
+          <button class="feature-card card-komik" data-route="komik" type="button">
+            <div class="card-media">
+              <img src="assets/komik/Mimpi Nuraga Sang Penjaga Mimpi-1.png" alt="Komik Atra Chapter 1" />
+              <div class="card-scrim"></div>
+            </div>
+            <div class="card-overlay">
+              <span class="card-tag">Chapter 1</span>
+              <span class="card-label">BACA KOMIK</span>
+              <span class="card-hint">Mimpi yang Menjadi Nyata</span>
+            </div>
+          </button>
+
+          <button class="feature-card card-shop" data-route="shop" type="button">
+            <div class="card-media">
+              <img src="assets/shop/Boneka.jpe" alt="Merchandise Atra" />
+              <div class="card-scrim"></div>
+            </div>
+            <div class="card-overlay">
+              <span class="card-tag">Merchandise</span>
+              <span class="card-label">SHOPPING</span>
+              <span class="card-hint">Koleksi Resmi Atra</span>
+            </div>
+          </button>
+
+          <button class="feature-card card-atra-ai" data-route="atra" type="button">
+            <div class="atra-card-bg">
+              <span class="atra-card-title">Atra</span>
+              <img src="assets/atra/atra-wave.png" alt="Atra AI Interaktif" class="atra-card-img" />
+              <span class="atra-card-pill">Mulai Ngobrol AI</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================== ATRA AI PAGE (Wireframe-7) ==================== -->
+      <section id="page-atra" class="page" aria-labelledby="atra-ai-title">
+        <div class="ai-layout">
+          <!-- Center Stage: Animated Talking Character -->
+          <div class="ai-stage-card">
+            <header class="ai-topbar">
+              <div class="ai-identity">
+                <div class="ai-mini-avatar">
+                  <img src="assets/atra/atra-idle.png" alt="Avatar Atra" />
+                  <span class="status-dot" aria-hidden="true"></span>
+                </div>
+                <div>
+                  <h2 id="atra-ai-title" class="ai-name">Atra AI</h2>
+                  <p id="atra-status-text" class="ai-status">Siap menemani &amp; merespons denganmu</p>
+                </div>
+              </div>
+
+              <div class="ai-controls">
+                <button id="toggle-voice-btn" class="toggle-chip is-on" type="button" title="Aktifkan atau matikan suara robot Atra">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <span id="voice-label">Suara Robot</span>
+                </button>
+                <button id="mic-btn-top" class="icon-btn" type="button" title="Bicara dengan mikrofon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
+                </button>
+              </div>
+            </header>
+
+            <!-- Live Animated Character Canvas/Viewport -->
+            <div class="character-arena" id="character-arena" title="Klik Atra untuk berinteraksi!">
+              <div class="arena-aura" aria-hidden="true">
+                <span class="aura-ring r1"></span>
+                <span class="aura-ring r2"></span>
+              </div>
+
+              <!-- Floating ambient particles -->
+              <div class="arena-particles" aria-hidden="true">
+                <span class="leaf l1"></span>
+                <span class="leaf l2"></span>
+                <span class="sparkle s1"></span>
+                <span class="sparkle s2"></span>
+              </div>
+
+              <div class="atra-rig state-idle" id="atra-rig">
+                <img
+                  id="atra-sprite"
+                  src="assets/atra/atra-wave.png"
+                  alt="Karakter AI Atra"
+                  class="atra-sprite"
+                  draggable="false"
+                />
+              </div>
+
+              <!-- Speech wave indicator when speaking -->
+              <div class="voice-visualizer" id="voice-visualizer" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+
+              <div class="expression-pill" id="expression-pill">Menyapa hangat</div>
+            </div>
+
+            <!-- Expression Quick Reactions & 2x2 Prompt Grid (Wireframe-7) -->
+            <div class="ai-prompts-section">
+              <div class="mood-bar" aria-label="Ekspresi Atra">
+                <button class="mood-btn" data-mood="wave" type="button">Sapa</button>
+                <button class="mood-btn" data-mood="happy" type="button">Senang</button>
+                <button class="mood-btn" data-mood="idea" type="button">Ide</button>
+                <button class="mood-btn" data-mood="think" type="button">Pikir</button>
+                <button class="mood-btn" data-mood="surprised" type="button">Kaget</button>
+                <button class="mood-btn" data-mood="pout" type="button">Cemberut</button>
+              </div>
+
+              <div class="prompt-grid">
+                <button class="prompt-pill" data-prompt="Ceritakan tentang dirimu dan Desa Nuraga!" type="button">
+                  Ceritakan tentang dirimu!
+                </button>
+                <button class="prompt-pill" data-prompt="Apa itu Nuraga Mimpi?" type="button">
+                  Apa itu Nuraga Mimpi?
+                </button>
+                <button class="prompt-pill" data-prompt="Siapa Bibi Diana dan misteri orang tuamu?" type="button">
+                  Siapa Bibi Diana?
+                </button>
+                <button class="prompt-pill" data-prompt="Bagaimana cara menjaga keseimbangan alam hari ini?" type="button">
+                  Tips menjaga alam
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Panel: Chat Conversation -->
+          <div class="ai-chat-card">
+            <div class="chat-header">
+              <div>
+                <h3>Obrolan dengan Atra</h3>
+                <span class="chat-sub">Ketik pesan atau gunakan mikrofon untuk berbicara</span>
+              </div>
+              <button id="clear-chat-btn" class="text-btn" type="button">Reset</button>
+            </div>
+
+            <div class="chat-messages" id="chat-messages" role="log" aria-live="polite"></div>
+
+            <form class="chat-input-bar" id="chat-form">
+              <input
+                type="text"
+                id="chat-input"
+                placeholder="Tulis pesan untuk Atra..."
+                autocomplete="off"
+                aria-label="Tulis pesan untuk Atra"
+              />
+              <button id="mic-btn-chat" class="chat-action-btn mic-btn" type="button" title="Bicara lewat mikrofon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="22"/></svg>
+              </button>
+              <button class="chat-action-btn send-btn" type="submit" title="Kirim pesan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SHOP PAGE (Merchandise, image + name only) ==================== -->
+      <section id="page-shop" class="page" aria-labelledby="shop-title">
+        <header class="page-header">
+          <div>
+            <span class="eyebrow">Merchandise Resmi</span>
+            <h2 id="shop-title" class="page-title">Katalog Shop Atra</h2>
+            <p class="page-subtitle">Koleksi pernak-pernik karakter Atra &amp; Nuraga Mimpi. Klik gambar untuk melihat detail lebih jelas.</p>
+          </div>
+          <button class="btn-outline" data-route="home" type="button">Kembali ke Home</button>
+        </header>
+
+        <div class="shop-grid" id="shop-grid">
+          <!-- Rendered cleanly by JS from shop items (only image + name, no prices) -->
+        </div>
+      </section>
+
+      <!-- ==================== ART GALLERY PAGE ==================== -->
+      <section id="page-art" class="page" aria-labelledby="art-title">
+        <header class="page-header">
+          <div>
+            <span class="eyebrow">Galeri Ilustrasi</span>
+            <h2 id="art-title" class="page-title">Art &amp; Lembar Karakter</h2>
+            <p class="page-subtitle">Kumpulan ilustrasi mozaik, stiker, lembar ekspresi, dan konsep proyek Nuraga Mimpi.</p>
+          </div>
+          <button class="btn-outline" data-route="home" type="button">Kembali ke Home</button>
+        </header>
+
+        <div class="filter-bar" id="art-filters">
+          <button class="filter-pill is-active" data-filter="all" type="button">Semua</button>
+          <button class="filter-pill" data-filter="illustration" type="button">Ilustrasi</button>
+          <button class="filter-pill" data-filter="sheet" type="button">Character Sheet</button>
+          <button class="filter-pill" data-filter="concept" type="button">Konsep Proyek</button>
+        </div>
+
+        <div class="art-grid" id="art-grid">
+          <!-- Rendered cleanly by JS -->
+        </div>
+      </section>
+
+      <!-- ==================== KOMIK READER PAGE ==================== -->
+      <section id="page-komik" class="page" aria-labelledby="komik-title">
+        <header class="page-header">
+          <div>
+            <span class="eyebrow">Koleksi Komik • Desa Nuraga &amp; Nuraga Mimpi</span>
+            <h2 id="komik-title" class="page-title">Komik Atra</h2>
+            <p class="page-subtitle">Pilih cerita komik di bawah ini, lalu baca per halaman atau dengan mode scroll.</p>
+          </div>
+          <div class="komik-header-actions">
+            <button class="btn-outline" data-route="home" type="button">Kembali ke Home</button>
+          </div>
+        </header>
+
+        <div class="komik-series-bar" role="tablist" aria-label="Pilih Cerita Komik">
+          <button class="komik-series-btn is-active" data-komik-series="ch1" type="button">
+            Chapter 1: Mimpi yang Menjadi Nyata
+          </button>
+          <button class="komik-series-btn" data-komik-series="kue" type="button">
+            Little Adventures: Kue yang Berantakan <span class="series-badge">Baru</span>
+          </button>
+          <button class="komik-series-btn" data-komik-series="short" type="button">
+            Cerita 5 Panel: Nuraga Mimpi
+          </button>
+        </div>
+
+        <div class="komik-toolbar" id="komik-toolbar">
+          <div class="komik-tabs" id="komik-mode-tabs" role="tablist">
+            <button class="komik-tab is-active" data-komik-mode="single" type="button">Mode Halaman</button>
+            <button class="komik-tab" data-komik-mode="scroll" type="button">Mode Scroll</button>
+          </div>
+
+          <div class="komik-pager" id="komik-pager">
+            <button id="komik-prev" class="pager-btn" type="button" aria-label="Halaman sebelumnya">&larr; Sebelumnya</button>
+            <span id="komik-page-indicator" class="pager-info">Halaman 1 / 5</span>
+            <button id="komik-next" class="pager-btn" type="button" aria-label="Halaman berikutnya">Berikutnya &rarr;</button>
+          </div>
+        </div>
+
+        <div id="komik-viewer" class="komik-viewer">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Lightbox Modal for Shop & Art & Komik Zoom -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Tutup pratinjau">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-title" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
